@@ -1,0 +1,53 @@
+.myname {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  margin-left: 20%;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-links{
+  display: flex;
+  justify-content: space-between;
+  margin-right: 20%;
+  text-decoration: none;
+  color: #333333;
+}
+
+.home1:hover{
+    color: black;
+    text-shadow: 2px 2px 5px gray;
+}
+
+.home2:hover{
+    color: black;
+    text-shadow: 2px 2px 5px gray;
+}
+
+.home3:hover{
+    color: black;
+    text-shadow: 2px 2px 5px gray;
+}
+.home4:hover{
+    color: black;
+    text-shadow: 2px 2px 5px gray;
+}
+.home5:hover{
+    color: black;
+    text-shadow: 2px 2px 5px gray;
+}
+.home6:hover{
+    color: black;
+    text-shadow: 2px 2px 5px gray;
+}
+
+.home-section,.about-section{
+  width: 100%;
+  min-height: 100vh;
+}
+
+html {
+  scroll-behavior: smooth;
+}
